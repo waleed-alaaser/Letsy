@@ -1,2 +1,2 @@
-# Letsy
+# Let
 full system for mentorship
